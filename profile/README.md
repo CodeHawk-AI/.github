@@ -1,6 +1,7 @@
-<div align="center">🦅 CodeHawk
+<div align="center">
+  <h1>🦅 CodeHawk</h1>
 
-⚡ Review Code Faster with AI
+<h3>⚡ Review Code Faster with AI</h3>
 
 <p>
 AI-powered code review tool that helps developers find bugs, improve quality, and ship faster.
